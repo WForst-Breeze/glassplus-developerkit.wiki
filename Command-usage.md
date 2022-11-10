@@ -1,6 +1,7 @@
 # Precautions
 > Before using it, please note that all the above commands require your op level to be **4**, which means that you cannot use any features of this mod in non-cheat mode worlds! Even if you are the admin of this server, please ask the server owner for permission before using any features of this mod. **The developer and Scandium Studio are not responsible for any problems and disputes.**
-## /glassinfo
+## Removed Commands
+### /glassinfo
 > **This command has been removed**
 
 Check the version of the mod.
@@ -47,6 +48,27 @@ Get a debug stick.
 Get a diamond sword has unbreaking III, sharpness V, sweeping edge III
 
 ![2022-11-10_16 08 37](https://user-images.githubusercontent.com/110760354/201035839-0631b68e-173a-4eee-bed6-e5c24309c8f8.png)
+
+---
+
+### /swordoflooting
+`Corresponding vanilla command: /give @s minecraft:diamond_sword{display:{Name:'{"text":"The Sword of Glass+","color":"gold"}'},Enchantments:[{id:"sharpness",lvl:5},{id:"unbreaking",lvl:3},{id:"sweeping",lvl:3},{id:"looting",lvl:3}]} 1`
+
+Get a diamond sword has unbreaking III, sharpness V, sweeping edge III, Looting III
+
+![2022-11-10_16 11 57](https://user-images.githubusercontent.com/110760354/201036407-a7379ab9-a164-4989-93b0-d48cd77a3f77.png)
+
+---
+
+### /swordofsuper
+`Corresponding vanilla command: /give @s minecraft:diamond_sword{display:{Name:'{"text":"The Sword of Glass++","color":"gold"}'},Unbreakable:1,Enchantments:[{id:"sharpness",lvl:5},{id:"unbreaking",lvl:3},{id:"sweeping",lvl:3},{id:"looting",lvl:3},{id:"mending",lvl:1}]} 1`
+
+Get a UNBREAKABLE diamond sword has unbreaking III, sharpness V, sweeping edge III, Looting III
+
+![2022-11-10_16 13 10](https://user-images.githubusercontent.com/110760354/201036647-7a6c75bd-472b-43fc-82fb-fa6e97c5c4d4.png)
+
+## Effect Given
+Generally speaking, the commands for item acquisition in this mod all start with "ef".
 
 ---
 
