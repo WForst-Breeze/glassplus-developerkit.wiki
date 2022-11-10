@@ -72,3 +72,46 @@ Generally speaking, the commands for item acquisition in this mod all start with
 
 ---
 
+### /efh, /efs, /efn
+/efh: `Corresponding vanilla command: /effect give @s minecraft:haste 999999 127 true`
+
+/efs: `Corresponding vanilla command: /effect give @s minecraft:strength 999999 256 true`
+
+/efn: `Corresponding vanilla command: /effect give @s minecraft:night_vision 999999 9 true`
+
+Gain time 999999 seconds, level 128 haste effect
+
+Gain time 999999 seconds, level 256 strength effect
+
+Gain time 999999 seconds, level 10 night vision effect
+
+![2022-11-10_16 20 57](https://user-images.githubusercontent.com/110760354/201038311-d2a9a94e-b9e5-42d9-8e8a-05b76b510b50.png)
+
+---
+
+### /superpotion
+`Corresponding vanilla command: /give @p minecraft:potion{CustomPotionEffects:[{Id:1,Amplifier:1,Duration:2147483647,ShowParticles:0b},{Id:3,Amplifier:127,Duration:2147483647,ShowParticles:0b},{Id:5,Amplifier:127,Duration:2147483647,ShowParticles:0b},{Id:8,Amplifier:1,Duration:2147483647,ShowParticles:0b},{Id:10,Amplifier:5,Duration:2147483647,ShowParticles:0b},{Id:11,Amplifier:4,Duration:2147483647,ShowParticles:0b},{Id:12,Duration:2147483647,ShowParticles:0b},{Id:13,Duration:2147483647,ShowParticles:0b},{Id:14,Duration:2147483647,ShowParticles:0b},{Id:16,Duration:2147483647,ShowParticles:0b},{Id:29,Duration:2147483647,ShowParticles:0b},{Id:30,Duration:2147483647,ShowParticles:0b}],CustomPotionColor:0,display:{Name:"\"Glass++ Super Good Potion\""}}`
+
+Get a potion which has most of the buff **(Speed, Haste, Strength, Jump Boost, Regeneration, Resistance, Fire Resistance, Water Breathing, Invisibility, Night Vision, Conduit Power, Dolphin's Grace)**
+
+![2022-11-10_16 24 54](https://user-images.githubusercontent.com/110760354/201039125-4f08c5be-3548-415a-90b6-57f79ab4b136.png)
+
+---
+
+### /levitation
+`Corresponding vanilla command: /effect give @p levitation 10 9 true`
+
+Gives the player a level 10 levitation effect for 10s
+
+![2022-11-10_16 28 42](https://user-images.githubusercontent.com/110760354/201040145-e6021251-6f9f-4fd2-bbf2-7eb2122ae5e0.png)
+
+---
+
+### /luckon (/luckoff)
+`Corresponding vanilla command: attribute @s generic.luck base set 1024`
+
+Set the player's generic.luck to 1024 （Use /luckoff to turn off）
+
+![2022-11-10_16 34 07](https://user-images.githubusercontent.com/110760354/201040973-b60a3de4-ffa5-46de-b937-cd669778a74b.png)
+
+## Other Commands
