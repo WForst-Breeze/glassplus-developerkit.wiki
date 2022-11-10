@@ -14,6 +14,7 @@ There are three ways to download this mod, Curseforge, Modrinth and Github Relea
 * Click the mod that suits your mod loader and game version.
 * Cilck the download button and wait a few seconds for the download to complete.
 ### Github Release
+> The mod downloaded on Github is only the Fabric version. If you need to download the Forge version, please go to Curseforge or Modrinth.
 * Go to our [Github](https://github.com/WForst-Breeze/glassplus-developerkit) repository and click "Release" on the right.
 * Find the version that suits your mod loader and game version.
 * Click on "Assets" and click on the first link below, wait a few seconds for the download to complete.
